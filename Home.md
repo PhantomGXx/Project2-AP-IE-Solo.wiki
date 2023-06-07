@@ -14,14 +14,7 @@ We will analyze each part one by one.
 ***
 
 ### #Flask.py
-This file is a Flask web application for an online marketplace where users can view, add, and remove items from different categories such as clothing, electronics, kitchenware, and miscellaneous. The application consists of a main page displaying items, a sell page for adding new items, and a cart page for managing the user's shopping cart. The items are stored in a CSV file named 'storage.csv', and the cart items are stored in a CSV file named 'cart.csv'. In this code, we are able to do these things with the main page, sell page, error page, and cart page.
-
-* The main page displays items from different categories, such as clothing, electronics, kitchenware, and miscellaneous. 
-* Each item has an image, name, description, and price in IRR and USD.
-* Users can add items to their cart by clicking the 'Add to Cart' button on the main page. 
-* Users can remove items from their cart by clicking the 'Remove from Cart' button on the cart page. 
-* Users can add new items to our online shop's main page by filling out a form on the sell page, accessible from the 'Sell Now!' button. 
-* Calculate the total price: The total price of the items in the cart is calculated and displayed in both IRR and USD. 
+This is the Flask code file, which is the backend for my online marketplace. This code is able to control the main page where we display our items in storage.csv, the sell page where we can add new items, and the cart page where we can manage the our shopping cart. We can also flash messages on the very top of the site and get an API from a site to find the exchange rate of IRR to USD and use that to calculate the prices for our items.
 
 ***
 
@@ -33,13 +26,13 @@ CSS Style Section:
 
 * The CSS styling in the code is used to enhance the appearance of the page and provide a consistent look and feel. I included transitions and hover effects for various elements to provide a more interactive user experience.
 
-Java Script Section:
+Java Script Section: [ This part was done for extra accessibility ] 
 
 * The JavaScript in the code is used for handling user interactions, such as scrolling and adding items to the cart. 
 
 HTML Section:
 
-* The header section contains the website logo, a search bar, a shopping cart icon, and a "Sell Now!" button. The navigation section provides links to different item categories. Each category has its own container, displaying item cards with images, names, descriptions, and prices. Users can add items to their cart by clicking the "Add to Cart" button on each item card. They are able to access their shopping cart by pressing the icon in the header. The search button is just for show and only leads to a pre-planned error page.
+* The header section contains the website logo, a search bar, a shopping cart icon, and a "Sell Now!" button. The navigation section provides links to different item categories. Each category has its own container, displaying item cards with images, names, descriptions, and prices in IRR and USD. Users can add items to their cart by clicking the "Add to Cart" button on each item card. They are able to access their shopping cart by pressing the shopping cart icon in the header. The search button is just for show and only leads to a pre-planned error page.
  
 * At the bottom right of the page, there's a "Back to Top" button that appears when the user scrolls down, allowing them to quickly return to the top of the page. The footer contains copyright information and links to other pages. 
 

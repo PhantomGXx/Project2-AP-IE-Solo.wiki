@@ -4,17 +4,18 @@ __Welcome to the Project2-AP-IE- Github wiki!__
 _Written by ASN (401104179)_
 
 (برای راحتی کار, به زبان انگلیسی نوشتم)
+Comments for better understanding are in the Code.
 
 # ShopAndSellNow ©  - International Online Shop 
 ## Introduction
 
-This project was divided into multiple parts, with the main parts being the Flask code (written in Python) and the templates of each page written in HTML and styled with CSS. Along with the API that was included in our Flask, the pictures which were uploaded to a site and our csv files that act as our databases.
+This project was divided into multiple parts, with the main parts being the Flask code (written in Python) and the templates of each page written in HTML and styled with CSS. Along with the API that was included in our Flask, the pictures which were uploaded to a site and a csv file that act as our database (storage).
 We will analyze each part one by one.
 
 ***
 
 ### #Flask.py
-This is the Flask code file, which is the backend for my online marketplace. This code is able to control the main page where we display our items in storage.csv, the sell page where we can add new items, and the cart page where we can manage the our shopping cart. We can also flash messages on the very top of the site and get an API from a site to find the exchange rate of IRR to USD and use that to calculate the prices for our items.
+This is the Flask code file, which is the backend for my online marketplace. This code is able to control the main page where we display our items from storage.csv, the sell page where we can add new items, the cart page where we can manage our shopping cart and an error page that is nothing more than a place-holder for pages of the site we didn't complete. We can also flash messages on the very top of the site and get an API from a site to find the live exchange rate of IRR to USD and use that to calculate the prices for our items for international marketing.
 
 ***
 
@@ -28,7 +29,7 @@ CSS Style Section:
 
 Java Script Section: [ This part was done for extra accessibility ] 
 
-* The JavaScript in the code is used for handling user interactions, such as scrolling and adding items to the cart. 
+* The JavaScript in the code is used for handling the user interactions, such as scrolling and adding items to the cart. 
 
 HTML Section:
 
@@ -66,12 +67,12 @@ Each item in the cart is displayed in a separate block with the following inform
 
 ### storage.csv
 This is a csv file made to contain all the items included on the site and displayed on the front page through our Flask code. The column titles are:
-* 'image': This cell of each row contains the url of our intended product.
-* 'name': This cell of each row contains the name of our intended product.
-* 'description': This cell of each row contains the description of our intended product.
-* 'category': This cell of each row contains the category to which our intended product belongs.
-* 'price_IRR': This cell of each row contains the price of our intended product in Iranian Rials.
-* 'price_USD': This cell of each row contains the price of our intended product in US dollars.
+* 'image': This cell of each row contains the url of our product.
+* 'name': This cell of each row contains the name of our product.
+* 'description': This cell of each row contains the description of our product.
+* 'category': This cell of each row contains the category to which our product belongs.
+* 'price_IRR': This cell of each row contains the price of our product in Iranian Rials.
+* 'price_USD': This cell of each row contains the price of our product in US dollars.
 
 
 ### Extras 

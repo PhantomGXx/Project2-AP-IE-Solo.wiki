@@ -4,7 +4,8 @@ __Welcome to the Project2-AP-IE- Github wiki!__
 _Written by ASN (401104179)_
 
 (برای راحتی کار, به زبان انگلیسی نوشتم)
-Comments for better understanding are in the Code.
+
+[[Comments for better understanding are in the Code.]]
 
 # ShopAndSellNow ©  - International Online Shop 
 ## Introduction

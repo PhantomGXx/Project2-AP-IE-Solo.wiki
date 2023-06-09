@@ -78,3 +78,6 @@ This is a csv file made to contain all the items included on the site and displa
 
 ### Extras 
 Now we get to the fun part. This code includes an API, which connects to a live exchanger site known as [fixer.io](https://apilayer.com/marketplace/exchangerates_data-api) which allows for 100 requests per month, for each email. The images of our shop's website are kept in this [gallery](https://postimg.cc/gallery/VfQJQVy) belonging to the site [postimages.org](https://postimages.org/). This code was made solo, with the help of Bito AI, an extension available on VSCode.
+
+![image](https://github.com/PhantomGXx/Project2-AP-IE-Solo/assets/126481191/fdf0c60b-7a20-459d-96b1-101d2cbc3477)
+![image](https://github.com/PhantomGXx/Project2-AP-IE-Solo/assets/126481191/74391b74-9153-4261-a1a7-7fdbd029d98c)
